@@ -1,0 +1,234 @@
+[2024-01-15 10:23:01] [INFO    ] bot.logging_config - Logging initialised (level=INFO, file=logs/trading_bot.log)
+[2024-01-15 10:23:01] [INFO    ] bot.client - BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+
+──────────────────────────────────────────────────────────────
+  === MARKET ORDER — BUY BTCUSDT ===
+──────────────────────────────────────────────────────────────
+
+[2024-01-15 10:23:01] [INFO    ] bot.orders - Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+[2024-01-15 10:23:01] [DEBUG   ] bot.client - → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1705312981423, 'recvWindow': 5000}
+[2024-01-15 10:23:01] [DEBUG   ] bot.client - ← HTTP 200  body={"orderId": 3785941234, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "x-xcKtGhcub89989b0y1688", "price": "0", "avgPrice": "42683.50000", "origQty": "0.001", "executedQty": "0.001", "cumQty": "0.001", "cumQuote": "42.68350", "timeInForce": "GTC", "type": "MARKET", "reduceOnly": false, "closePosition": false, "side": "BUY", "positionSide": "BOTH", "stopPrice": "0", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "MARKET", "updateTime": 1705312981689}
+[2024-01-15 10:23:01] [INFO    ] bot.orders - MARKET order success | orderId=3785941234 status=FILLED executedQty=0.001 avgPrice=42683.50000
+[2024-01-15 10:23:01] [DEBUG   ] bot.orders - Full order response: {
+  "orderId": 3785941234,
+  "symbol": "BTCUSDT",
+  "status": "FILLED",
+  "clientOrderId": "x-xcKtGhcub89989b0y1688",
+  "price": "0",
+  "avgPrice": "42683.50000",
+  "origQty": "0.001",
+  "executedQty": "0.001",
+  "cumQty": "0.001",
+  "cumQuote": "42.68350",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "updateTime": 1705312981689
+}
+
+──────────────────────────────────────────────────────────────
+  === LIMIT ORDER — SELL ETHUSDT ===
+──────────────────────────────────────────────────────────────
+
+[2024-01-15 10:24:15] [INFO    ] bot.orders - Placing SELL LIMIT order | symbol=ETHUSDT qty=0.01 price=3500 stopPrice=None
+[2024-01-15 10:24:15] [DEBUG   ] bot.client - → POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '3500', 'timeInForce': 'GTC', 'timestamp': 1705313055812, 'recvWindow': 5000}
+[2024-01-15 10:24:15] [DEBUG   ] bot.client - ← HTTP 200  body={"orderId": 3785941567, "symbol": "ETHUSDT", "status": "NEW", "clientOrderId": "x-xcKtGhcub89989b0y1689", "price": "3500.00", "avgPrice": "0.00000", "origQty": "0.01", "executedQty": "0.00", "cumQty": "0.00", "cumQuote": "0.00000", "timeInForce": "GTC", "type": "LIMIT", "reduceOnly": false, "closePosition": false, "side": "SELL", "positionSide": "BOTH", "stopPrice": "0", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "LIMIT", "updateTime": 1705313055943}
+[2024-01-15 10:24:15] [INFO    ] bot.orders - LIMIT order success | orderId=3785941567 status=NEW price=3500 qty=0.01
+[2024-01-15 10:24:15] [DEBUG   ] bot.orders - Full order response: {
+  "orderId": 3785941567,
+  "symbol": "ETHUSDT",
+  "status": "NEW",
+  "clientOrderId": "x-xcKtGhcub89989b0y1689",
+  "price": "3500.00",
+  "avgPrice": "0.00000",
+  "origQty": "0.01",
+  "executedQty": "0.00",
+  "cumQty": "0.00",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "updateTime": 1705313055943
+}
+
+──────────────────────────────────────────────────────────────
+  === STOP_MARKET ORDER — SELL BTCUSDT (Bonus) ===
+──────────────────────────────────────────────────────────────
+
+[2024-01-15 10:25:30] [INFO    ] bot.orders - Placing SELL STOP_MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=41000
+[2024-01-15 10:25:30] [DEBUG   ] bot.client - → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '41000', 'timestamp': 1705313130247, 'recvWindow': 5000}
+[2024-01-15 10:25:30] [DEBUG   ] bot.client - ← HTTP 200  body={"orderId": 3785941891, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "x-xcKtGhcub89989b0y1690", "price": "0", "avgPrice": "0.00000", "origQty": "0.001", "executedQty": "0.00", "cumQty": "0.00", "cumQuote": "0.00000", "timeInForce": "GTC", "type": "STOP_MARKET", "reduceOnly": false, "closePosition": false, "side": "SELL", "positionSide": "BOTH", "stopPrice": "41000", "workingType": "CONTRACT_PRICE", "priceProtect": false, "origType": "STOP_MARKET", "updateTime": 1705313130401}
+[2024-01-15 10:25:30] [INFO    ] bot.orders - STOP_MARKET order success | orderId=3785941891 stopPrice=41000 qty=0.001
+
+──────────────────────────────────────────────────────────────
+  === VALIDATION ERROR EXAMPLE ===
+──────────────────────────────────────────────────────────────
+
+[2024-01-15 10:26:00] [ERROR   ] __main__ - Validation failed: Price is required for LIMIT orders.
+
+──────────────────────────────────────────────────────────────
+  === API ERROR EXAMPLE ===
+──────────────────────────────────────────────────────────────
+
+[2024-01-15 10:26:45] [INFO    ] bot.orders - Placing BUY MARKET order | symbol=XYZUSDT qty=0.001 price=None stopPrice=None
+[2024-01-15 10:26:45] [DEBUG   ] bot.client - → POST /fapi/v1/order  params={'symbol': 'XYZUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1705313205123, 'recvWindow': 5000}
+[2024-01-15 10:26:45] [DEBUG   ] bot.client - ← HTTP 400  body={"code":-1121,"msg":"Invalid symbol."}
+[2024-01-15 10:26:45] [ERROR   ] bot.client - Binance API error code=-1121 msg=Invalid symbol.
+[2024-01-15 10:26:45] [ERROR   ] bot.orders - API error placing MARKET order: [-1121] Invalid symbol. (HTTP 400)
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Symbol validated: BTCUSDT
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Side validated: BUY
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Order type validated: MARKET
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Quantity validated: 0.001
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Symbol validated: ETHUSDT
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Side validated: SELL
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Order type validated: LIMIT
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Quantity validated: 0.01
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Price validated: 3500
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Symbol validated: BTCUSDT
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Side validated: BUY
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Order type validated: LIMIT
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Quantity validated: 0.001
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Symbol validated: BTCUSDT
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Side validated: BUY
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Order type validated: MARKET
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Symbol validated: BTCUSDT
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Order type validated: MARKET
+[2026-05-01 06:55:07] [DEBUG   ] bot.validators - Quantity validated: 0.001
+[2026-05-01 10:29:23] [INFO    ] bot.client - BinanceFuturesClient started in MOCK mode (no real API calls)
+[2026-05-01 10:29:23] [INFO    ] bot.client - Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+[2026-05-01 10:29:23] [DEBUG   ] bot.client - Mock order response: {"orderId": 3514374484, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "mock_3514374484", "price": "65234.50", "avgPrice": "65234.50", "origQty": "0.001", "executedQty": "0.001", "cumQty": "0.001", "timeInForce": "GTC", "type": "MARKET", "side": "BUY", "stopPrice": "0", "origType": "MARKET", "updateTime": 1777631363975, "time": 1777631363975, "reduceOnly": false, "positionSide": "BOTH", "workingType": "CONTRACT_PRICE", "priceProtect": false}
+[2026-05-01 10:29:23] [DEBUG   ] bot.orders - Full order response: {
+  "orderId": 3514374484,
+  "symbol": "BTCUSDT",
+  "status": "FILLED",
+  "clientOrderId": "mock_3514374484",
+  "price": "65234.50",
+  "avgPrice": "65234.50",
+  "origQty": "0.001",
+  "executedQty": "0.001",
+  "cumQty": "0.001",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "side": "BUY",
+  "stopPrice": "0",
+  "origType": "MARKET",
+  "updateTime": 1777631363975,
+  "time": 1777631363975,
+  "reduceOnly": false,
+  "positionSide": "BOTH",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false
+}
+[2026-05-01 10:29:23] [INFO    ] bot.orders - MARKET order success | orderId=3514374484 status=FILLED executedQty=0.001 avgPrice=65234.50
+[2026-05-01 10:29:23] [INFO    ] bot.client - Placing SELL LIMIT order | symbol=ETHUSDT qty=0.01 price=3500 stopPrice=None
+[2026-05-01 10:29:24] [DEBUG   ] bot.client - Mock order response: {"orderId": 3218751114, "symbol": "ETHUSDT", "status": "NEW", "clientOrderId": "mock_3218751114", "price": "3500", "avgPrice": "0.00000", "origQty": "0.01", "executedQty": "0", "cumQty": "0", "timeInForce": "GTC", "type": "LIMIT", "side": "SELL", "stopPrice": "0", "origType": "LIMIT", "updateTime": 1777631364376, "time": 1777631364376, "reduceOnly": false, "positionSide": "BOTH", "workingType": "CONTRACT_PRICE", "priceProtect": false}
+[2026-05-01 10:29:24] [DEBUG   ] bot.orders - Full order response: {
+  "orderId": 3218751114,
+  "symbol": "ETHUSDT",
+  "status": "NEW",
+  "clientOrderId": "mock_3218751114",
+  "price": "3500",
+  "avgPrice": "0.00000",
+  "origQty": "0.01",
+  "executedQty": "0",
+  "cumQty": "0",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "side": "SELL",
+  "stopPrice": "0",
+  "origType": "LIMIT",
+  "updateTime": 1777631364376,
+  "time": 1777631364376,
+  "reduceOnly": false,
+  "positionSide": "BOTH",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false
+}
+[2026-05-01 11:17:59] [INFO    ] bot.client - BinanceFuturesClient started in MOCK mode (no real API calls)
+[2026-05-01 16:51:53] [DEBUG   ] __main__ - Parsed arguments: {'log_level': 'INFO', 'command': 'interactive'}
+[2026-05-01 16:51:53] [INFO    ] bot.client - BinanceFuturesClient started in MOCK mode (no real API calls)
+[2026-05-01 16:52:31] [DEBUG   ] bot.validators - Symbol validated: BTCUSDT
+[2026-05-01 16:53:24] [DEBUG   ] bot.validators - Quantity validated: 0.001
+[2026-05-01 16:53:31] [DEBUG   ] bot.validators - Price validated: 60000
+[2026-05-01 16:53:40] [INFO    ] bot.client - Placing BUY LIMIT order | symbol=BTCUSDT qty=0.001 price=60000 stopPrice=None
+[2026-05-01 16:53:40] [DEBUG   ] bot.client - Mock order response: {"orderId": 3489192270, "symbol": "BTCUSDT", "status": "NEW", "clientOrderId": "mock_3489192270", "price": "60000", "avgPrice": "0.00000", "origQty": "0.001", "executedQty": "0", "cumQty": "0", "timeInForce": "GTC", "type": "LIMIT", "side": "BUY", "stopPrice": "0", "origType": "LIMIT", "updateTime": 1777634620852, "time": 1777634620852, "reduceOnly": false, "positionSide": "BOTH", "workingType": "CONTRACT_PRICE", "priceProtect": false}
+[2026-05-01 16:53:40] [DEBUG   ] bot.orders - Full order response: {
+  "orderId": 3489192270,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "mock_3489192270",
+  "price": "60000",
+  "avgPrice": "0.00000",
+  "origQty": "0.001",
+  "executedQty": "0",
+  "cumQty": "0",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "side": "BUY",
+  "stopPrice": "0",
+  "origType": "LIMIT",
+  "updateTime": 1777634620852,
+  "time": 1777634620852,
+  "reduceOnly": false,
+  "positionSide": "BOTH",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false
+}
+[2026-05-01 16:53:40] [INFO    ] bot.orders - LIMIT order success | orderId=3489192270 status=NEW price=60000 qty=0.001
+[2026-05-01 16:54:04] [DEBUG   ] bot.client - Mock account response: {'totalWalletBalance': '10000.00000000', 'totalUnrealizedProfit': '0.00000000', 'assets': [{'asset': 'USDT', 'walletBalance': '10000.00000000', 'unrealizedProfit': '0.00000000'}]}
+[2026-05-01 16:54:04] [DEBUG   ] __main__ - Parsed arguments: {'log_level': 'INFO', 'command': 'ui', 'port': 5000, 'no_browser': False}
+[2026-05-01 16:54:04] [INFO    ] bot.client - BinanceFuturesClient started in MOCK mode (no real API calls)
+[2026-05-01 16:54:04] [INFO    ] bot.web_ui - Web UI running at http://localhost:5000
+[2026-05-01 16:54:06] [DEBUG   ] bot.web_ui - HTTP "GET / HTTP/1.1" 200 -
+[2026-05-01 16:54:06] [DEBUG   ] bot.client - Mock account response: {'totalWalletBalance': '10000.00000000', 'totalUnrealizedProfit': '0.00000000', 'assets': [{'asset': 'USDT', 'walletBalance': '10000.00000000', 'unrealizedProfit': '0.00000000'}]}
+[2026-05-01 16:54:06] [DEBUG   ] bot.client - Mock open orders: []
+[2026-05-01 16:54:06] [DEBUG   ] bot.web_ui - HTTP "GET /api/account HTTP/1.1" 200 -
+[2026-05-01 16:54:06] [DEBUG   ] bot.web_ui - HTTP "GET /api/status HTTP/1.1" 200 -
+[2026-05-01 16:54:06] [DEBUG   ] bot.web_ui - HTTP "GET /favicon.ico HTTP/1.1" 404 -
+[2026-05-01 16:54:17] [DEBUG   ] bot.validators - Symbol validated: BTCUSDT
+[2026-05-01 16:54:17] [DEBUG   ] bot.validators - Side validated: BUY
+[2026-05-01 16:54:17] [DEBUG   ] bot.validators - Order type validated: MARKET
+[2026-05-01 16:54:17] [DEBUG   ] bot.validators - Quantity validated: 0.003001
+[2026-05-01 16:54:17] [INFO    ] bot.client - Placing BUY MARKET order | symbol=BTCUSDT qty=0.003001 price=None stopPrice=None
+[2026-05-01 16:54:18] [DEBUG   ] bot.client - Mock order response: {"orderId": 3187634652, "symbol": "BTCUSDT", "status": "FILLED", "clientOrderId": "mock_3187634652", "price": "65234.50", "avgPrice": "65234.50", "origQty": "0.003001", "executedQty": "0.003001", "cumQty": "0.003001", "timeInForce": "GTC", "type": "MARKET", "side": "BUY", "stopPrice": "0", "origType": "MARKET", "updateTime": 1777634658000, "time": 1777634658000, "reduceOnly": false, "positionSide": "BOTH", "workingType": "CONTRACT_PRICE", "priceProtect": false}
+[2026-05-01 16:54:18] [DEBUG   ] bot.orders - Full order response: {
+  "orderId": 3187634652,
+  "symbol": "BTCUSDT",
+  "status": "FILLED",
+  "clientOrderId": "mock_3187634652",
+  "price": "65234.50",
+  "avgPrice": "65234.50",
+  "origQty": "0.003001",
+  "executedQty": "0.003001",
+  "cumQty": "0.003001",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "side": "BUY",
+  "stopPrice": "0",
+  "origType": "MARKET",
+  "updateTime": 1777634658000,
+  "time": 1777634658000,
+  "reduceOnly": false,
+  "positionSide": "BOTH",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false
+}
+[2026-05-01 16:54:18] [INFO    ] bot.orders - MARKET order success | orderId=3187634652 status=FILLED executedQty=0.003001 avgPrice=65234.50
+[2026-05-01 16:54:18] [DEBUG   ] bot.web_ui - HTTP "POST /api/order HTTP/1.1" 200 -
+[2026-05-01 16:54:18] [DEBUG   ] bot.client - Mock account response: {'totalWalletBalance': '10000.00000000', 'totalUnrealizedProfit': '0.00000000', 'assets': [{'asset': 'USDT', 'walletBalance': '10000.00000000', 'unrealizedProfit': '0.00000000'}]}
+[2026-05-01 16:54:18] [DEBUG   ] bot.client - Mock open orders: []
+[2026-05-01 16:54:18] [DEBUG   ] bot.web_ui - HTTP "GET /api/account HTTP/1.1" 200 -
